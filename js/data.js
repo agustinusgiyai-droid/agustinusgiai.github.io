@@ -5,7 +5,7 @@
 
 /* --- Identitas & tautan (kosongkan "" bila belum ada; tombolnya disembunyikan) --- */
 var PROFIL = {
-  email:    "",              // contoh: "agustinus.giai@uncen.ac.id"
+  email:    "agustinus_giai@ftuncen.ac.id",              // contoh: "agustinus.giai@uncen.ac.id"
   whatsapp: "6281296671081", // nomor WhatsApp untuk pemesanan buku, tanpa + dan spasi
   sinta:    "",              // contoh: "https://sinta.kemdiktisaintek.go.id/authors/profile/1234567"
   scopus:   ""               // contoh: "https://www.scopus.com/authid/detail.uri?authorId=..."

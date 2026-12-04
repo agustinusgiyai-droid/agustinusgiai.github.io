@@ -15,16 +15,16 @@ var PROFIL = {
        bila kosong, website menggambar sampul berwarna otomatis. harga: misalnya "Rp 150.000" --- */
 var BUKU = [
   { id: "perpindahan-panas", judul: "Termodinamika II", sub: "Perpindahan Panas · Jilid 1", warna: "biru",
-    penerbit: "Pustaka Larasan, 2025 · 160 halaman", harga: "Rp 150.000", sampul: "images/buku/perpindahan-panas.jpg",
+    penerbit: "Pustaka Larasan, 2025 · 160 halaman", harga: "Rp 160.000", sampul: "images/buku/perpindahan-panas.jpg",
     isi: "Ringkasan rumus, kumpulan soal, dan jawaban perpindahan panas: konduksi, konveksi, dan radiasi, disusun untuk latihan mahasiswa teknik." },
   { id: "teori-energi", judul: "Termodinamika I", sub: "Teori Energi · Jilid 2", warna: "hijau",
-    penerbit: "Untuk persiapan ujian mahasiswa dan umum", harga: "Rp 180.000", sampul: "images/buku/teori-energi.jpg",
+    penerbit: "Untuk persiapan ujian mahasiswa dan umum", harga: "Rp 120.000", sampul: "images/buku/teori-energi.jpg",
     isi: "Ringkasan rumus, kumpulan soal, dan jawaban tentang energi, kerja, kalor, dan hukum pertama termodinamika." },
   { id: "proses-termodinamika", judul: "Termodinamika II", sub: "Proses Termodinamika", warna: "coklat",
-    penerbit: "Untuk persiapan ujian mahasiswa dan umum", harga: "Rp 180.000", sampul: "images/buku/proses-termodinamika.jpg",
+    penerbit: "Untuk persiapan ujian mahasiswa dan umum", harga: "Rp 160.000", sampul: "images/buku/proses-termodinamika.jpg",
     isi: "Ringkasan rumus, kumpulan soal, dan jawaban proses termodinamika: siklus daya, diagram T–s, eksergi, dan udara lembap." },
   { id: "manajemen-termal", judul: "Manajemen Termal", sub: "Komponen dan Peralatan", warna: "kuning",
-    penerbit: "Untuk persiapan ujian mahasiswa dan praktisi teknik", harga: "Rp 200.000", sampul: "images/buku/manajemen-termal.jpg",
+    penerbit: "Untuk persiapan ujian mahasiswa dan praktisi teknik", harga: "Rp 160.000", sampul: "images/buku/manajemen-termal.jpg",
     isi: "Ringkasan rumus dan 143 soal beserta jawaban tentang pengelolaan panas pada komponen dan peralatan teknik, termasuk sirip dan pendinginan." }
 ];
 

@@ -181,7 +181,7 @@ img{max-width:100%;display:block}
 .p-biru{--pc:var(--biru)}.p-hijau{--pc:var(--hijau)}.p-kuning{--pc:var(--kuning)}.p-coklat{--pc:var(--coklat)}
 
 /* ---------- penelitian ---------- */
-.kartu-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:20px}
+.kartu-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:22px}
 .kartu{background:#fff;border-radius:22px;padding:26px;box-shadow:var(--bayang);border-top:8px solid var(--kc);position:relative;overflow:hidden}
 .kartu::after{content:"";position:absolute;right:-24px;top:-24px;width:90px;height:90px;border-radius:50%;background:var(--kc);opacity:.12}
 .kartu svg{width:60px;height:60px;padding:11px;border-radius:16px;background:var(--kc);fill:none;stroke:#fff;stroke-width:2.8;stroke-linecap:round;stroke-linejoin:round;margin-bottom:14px}

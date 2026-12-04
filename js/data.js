@@ -7,8 +7,8 @@
 var PROFIL = {
   email:    "agustinus_giai@ftuncen.ac.id",              // contoh: "agustinus.giai@uncen.ac.id"
   whatsapp: "6281296671081", // nomor WhatsApp untuk pemesanan buku, tanpa + dan spasi
-  sinta:    "",              // contoh: "https://sinta.kemdiktisaintek.go.id/authors/profile/1234567"
-  scopus:   ""               // contoh: "https://www.scopus.com/authid/detail.uri?authorId=..."
+  sinta:    "https://sinta.kemdiktisaintek.go.id/authors/profile/6904723",              // contoh: "https://sinta.kemdiktisaintek.go.id/authors/profile/1234567"
+  scopus:   "https://www.elsevier.com/products/scopus"               // contoh: "https://www.scopus.com/authid/detail.uri?authorId=..."
 };
 
 /* --- Buku yang dijual. sampul: isi "images/buku/nama.jpg" bila sudah punya foto sampul asli;

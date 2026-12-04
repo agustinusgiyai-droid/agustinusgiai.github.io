@@ -114,10 +114,12 @@ var PUBLIKASI = [
 
 /* --- Pelatihan & pengabdian --- */
 var KEGIATAN = [
+  { waktu: "2026", judul: "Pelatikan K3 Konstruksi jenjang Ahli Madya Konstruksi", tempat: "Jayapura" },
   { waktu: "2026", judul: "Trainer ToT Perancangan HVAC pada Bangunan", tempat: "Jayapura" },
   { waktu: "2026", judul: "Trainer ToT Perpipaan Bangunan & Kebutuhan Air Bersih", tempat: "Jayapura" },
   { waktu: "2026", judul: "Pelatihan daring Penulisan Artikel Jurnal Ilmiah bagi mahasiswa", tempat: "Daring" },
   { waktu: "2026", judul: "Pelatihan LaTeX untuk penulisan tugas akhir, mahasiswa asrama Deiyai", tempat: "Jayapura" },
+  { waktu: "2024", judul: "Pelatihan Perancangan PLTMH", tempat: "Jayapura" },
   { waktu: "2022", judul: "Pelatihan Matematika GASING bagi guru sekolah dasar", tempat: "Kabupaten Deiyai" },
   { waktu: "2022", judul: "Mendirikan kursus bahasa Jerman, Inggris, Rusia, serta matematika, kimia dan fisika", tempat: "Papua" }
 ];
